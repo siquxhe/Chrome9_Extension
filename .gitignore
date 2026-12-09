@@ -26,3 +26,33 @@ ltmain.sh
 missing
 stamp-h1
 ChangeLog
+
+# ---- Chrome9_Extension: local RE artifacts & proprietary binaries ----
+# 专有驱动 / VBIOS / 安装包（绝不提交，版权归 VIA/S3 等权利人）
+*.dll
+*.exe
+*.sys
+*.bin
+*.rom
+*.pdb
+*.idb
+*.i64
+*.gpr
+*.rep
+*.zip
+*.7z
+*.rar
+*.msi
+*.cab
+# Python / 仿真工具
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# 编辑器 / 系统 / 本地日志
+*.swp
+*~
+.DS_Store
+Thumbs.db
+*.log
+.tmp/
